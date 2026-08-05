@@ -1,3 +1,3 @@
-def sub(a,b):
-    return a - b
-print(sub(10, 5))
+def mul(a,b):
+    return a * b
+print(mul(10, 5))
